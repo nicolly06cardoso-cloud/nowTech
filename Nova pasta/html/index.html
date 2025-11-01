@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <title>NowTech</title>
+</head>
+<body>
+    <header>
+        <div class="logo">NowTech</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Contatos</a></li>
+            </ul>
+        </nav>
+        <div class="menu">
+            <button class="btn-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="icon" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="tech-circulos"> 
+            <div class="circulos"></div>
+            <div class="circulos"></div>
+            <div class="circulos"></div>
+            <div class="circulos"></div>
+        </div>
+
+        <div class="lista">
+            <div class="item active">
+                <div class="produto-img">
+                    <img src="../img/apple-watch.png" alt="Apple Watch">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag">Novo Lançamento</p>
+                    <p class="produto-nome">Apple Watch Series 10</p>
+                    <p class="produto-descricao">O Apple Watch Series 10 é o smartwatch mais avançado da Apple, com recursos de saúde e fitness de última geração.</p>
+                    <button class="btn">Saiba Mais</button>
+                </div>              
+            </div>
+
+            <div class="item">
+                <div class="produto-img">
+                    <img src="../img/air-pods.png" alt="Air Pods Max">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag">Alta Performace</p>
+                    <p class="produto-nome">Air Pods Max</p>
+                    <p class="produto-descricao">Os Air Pods Max oferecem uma experiência de áudio imersiva com cancelamento de ruído ativo.</p>
+                    <button class="btn">Saiba Mais</button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="produto-img">
+                    <img src="../img/vision-pro.png" alt="Apple Vision Pro">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag">Tecnologia de Ponta</p>
+                    <p class="produto-nome">Apple Vision Pro</p>
+                    <p class="produto-descricao">O Apple Vision Pro é um headset de realidade mista que combina o mundo digital e físico de maneira inovadora.</p>
+                    <button class="btn">Saiba Mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="seta">
+            <button class="seta-btn" id="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                    <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+                </svg>
+            </button>
+            <button class="seta-btn" id="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                    <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="indicadores">
+            <div class="numero">01</div>
+            <div class="pontos">
+                <div class="ponto active" data-index = "0"></div>
+                <div class="ponto" data-index = "1"></div>
+                <div class="ponto" data-index = "2"></div>
+            </div>
+        </div>
+    </main>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
